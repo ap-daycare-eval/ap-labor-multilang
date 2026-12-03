@@ -1,7 +1,7 @@
 {
   "name": "ap-labor-multilang",
   "displayName": "소규모 사업장 노무 + 다국어",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "직원 1~30명 사업장의 최저임금·주휴수당·가산수당·연차·퇴직금 계산과 근로계약서·급여명세서 작성, 외국인 직원용 베트남어·따갈로그어·우즈베크어 등 다국어 번역을 돕는 도우미. Korean small business labor calculator with multilingual documents.",
   "author": {
     "name": "성훈",
