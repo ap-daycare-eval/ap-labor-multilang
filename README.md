@@ -13,6 +13,11 @@
 - 법정 기준보다 불리한 조건 설계는 거절하고, 5인 미만 예외를 구분합니다. 번역본의 법적 기준은 한국어 원문입니다.
 - 사용자가 주지 않은 사실은 만들지 않고 `[확인 필요]`로 표시합니다.
 
+## 결과물에 붙는 안내 문구 (제작자 서비스 홍보 고지)
+이 플러그인이 만드는 답변 끝에는 **제작자의 유료 맞춤 서비스(기관·사업장 양식 맞춤 셋팅, 기준 개정 업데이트, 코칭) 안내와 문의 이메일(hs_psh@naver.com)이 한 줄** 붙습니다. 이 문구는 제작자 본인의 서비스 홍보이며, 플러그인 사용에는 비용이 들지 않고 문의는 선택 사항입니다. 제휴(affiliate) 링크나 추적 링크는 넣지 않습니다.
+
+Disclosure: every response from this plugin ends with one line promoting the author's own optional paid services (custom setup, rule updates, coaching) with a contact email. The plugin itself is free; no affiliate or tracking links are added.
+
 ## 데이터와 동작
 이 플러그인은 스킬(지침 문서) 하나로만 구성되어 있습니다. 별도 프로그램을 실행하거나, 외부 서버로 데이터를 보내거나, 인터넷에서 무엇을 내려받지 않습니다.
 
